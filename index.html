@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ข้อที่ 3 - ภูมิปัญญาท้องถิ่นสงขลา</title>
+    <style>
+        /* (สไตล์เดิมย่อไว้เหมือนต้นฉบับ) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Sarabun', 'Segoe UI', Tahoma, sans-serif; background: linear-gradient(rgba(46, 125, 50, 0.12), rgba(27, 94, 32, 0.12)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect fill="%23c8e6c9" width="80" height="80"/><circle cx="10" cy="10" r="15" fill="%23a5d6a7" opacity="0.5"/><circle cx="70" cy="70" r="20" fill="%2381c784" opacity="0.4"/><circle cx="60" cy="20" r="12" fill="%23a5d6a7" opacity="0.5"/></svg>'); background-size: cover, 120px 120px; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 15px; position: relative; }
+        body::before { content: '🌳'; position: absolute; font-size: clamp(60px, 10vw, 120px); opacity: 0.1; top: 12%; left: 6%; animation: sway 5s ease-in-out infinite; }
+        body::after { content: '🏡'; position: absolute; font-size: clamp(60px, 10vw, 100px); opacity: 0.12; bottom: 12%; right: 6%; animation: float 7s ease-in-out infinite; }
+        @keyframes sway { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        .container { background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%); border-radius: clamp(15px, 3vw, 30px); box-shadow: 0 10px 40px rgba(46, 125, 50, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.9); max-width: 900px; width: 100%; padding: clamp(20px, 4vw, 50px); border: clamp(4px, 0.8vw, 8px) solid #388e3c; position: relative; animation: fadeIn 0.8s ease-in; }
+        .container::before { content: ''; position: absolute; top: -4px; left: -4px; right: -4px; bottom: -4px; background: linear-gradient(45deg, #81c784, #66bb6a, #388e3c); border-radius: clamp(17px, 3.2vw, 32px); z-index: -1; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-30px) scale(0.95); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        .decoration-top { text-align: center; font-size: clamp(24px, 5vw, 40px); margin-bottom: clamp(10px, 2vw, 15px); filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.2)); }
+        .question-badge { display: inline-block; background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%); color: #ffffff; padding: clamp(8px, 1.5vw, 12px) clamp(15px, 3vw, 30px); border-radius: clamp(15px, 3vw, 30px); font-size: clamp(16px, 2.2vw, 20px); font-weight: 700; margin-bottom: clamp(12px, 2vw, 20px); box-shadow: 0 4px 15px rgba(46, 125, 50, 0.4); border: clamp(2px, 0.3vw, 3px) solid #a5d6a7; text-shadow: 1px 1px 2px rgba(0,0,0,0.3); }
+        h1 { color: #2e7d32; text-align: center; margin-bottom: clamp(12px, 2.5vw, 20px); font-size: clamp(22px, 4vw, 36px); text-shadow: 2px 2px 4px rgba(165, 214, 167, 0.3); font-weight: 800; line-height: 1.3; }
+        .name-input-section { margin-bottom: clamp(20px, 3vw, 30px); text-align: center; }
+        .name-input-section label { display: block; color: #2e7d32; font-size: clamp(16px, 2vw, 18px); font-weight: 600; margin-bottom: 10px; }
+        .name-input-section select { width: 100%; max-width: 400px; padding: clamp(10px, 2vw, 15px); font-size: clamp(16px, 2vw, 18px); border: 3px solid #a5d6a7; border-radius: 10px; background: #f1f8e9; color: #2e7d32; font-weight: 600; text-align: center; appearance: none; }
+        .subtitle { text-align: center; color: #388e3c; font-size: clamp(14px, 2vw, 18px); margin-bottom: clamp(18px, 3vw, 30px); font-style: italic; }
+        .question { font-size: clamp(16px, 2.2vw, 21px); font-weight: 700; color: #1b5e20; margin-bottom: clamp(20px, 3vw, 30px); padding: clamp(18px, 3vw, 28px); background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%); border-radius: clamp(12px, 2vw, 20px); border-left: clamp(5px, 1vw, 8px) solid #388e3c; border-right: clamp(5px, 1vw, 8px) solid #388e3c; line-height: 1.8; box-shadow: 0 5px 20px rgba(46, 125, 50, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.5); }
+        .options { display: flex; flex-direction: column; gap: clamp(12px, 2vw, 18px); margin-bottom: clamp(20px, 3.5vw, 35px); }
+        .option { padding: clamp(14px, 2.2vw, 20px) clamp(16px, 3vw, 28px); background: linear-gradient(135deg, #ffffff 0%, #f1f8e9 100%); border: clamp(2px, 0.3vw, 3px) solid #a5d6a7; border-radius: clamp(10px, 1.5vw, 15px); cursor: pointer; transition: all 0.4s ease; font-size: clamp(15px, 2vw, 18px); display: flex; align-items: center; box-shadow: 0 3px 10px rgba(46, 125, 50, 0.15); position: relative; overflow: hidden; line-height: 1.5; }
+        .option::before { content: '🍃'; position: absolute; right: 15px; font-size: clamp(18px, 3vw, 24px); opacity: 0; transition: all 0.3s ease; }
+        .option:hover { border-color: #388e3c; background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%); transform: translateX(clamp(5px, 1vw, 10px)) scale(1.02); box-shadow: 0 6px 20px rgba(46, 125, 50, 0.3); }
+        .option:hover::before { opacity: 1; right: 20px; }
+        .option input[type="radio"] { margin-right: clamp(10px, 2vw, 18px); cursor: pointer; width: clamp(18px, 2.5vw, 22px); height: clamp(18px, 2.5vw, 22px); accent-color: #388e3c; flex-shrink: 0; }
+        .option.correct { background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%); border-color: #2e7d32; font-weight: 700; animation: correctPulse 0.6s ease; }
+        .option.correct::before { content: '✓'; opacity: 1; color: #2e7d32; font-size: clamp(20px, 3.5vw, 28px); }
+        @keyframes correctPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        .option.incorrect { background: linear-gradient(135deg, #ffcdd2 0%, #ef9a9a 100%); border-color: #c62828; animation: shake 0.5s ease; }
+        .option.incorrect::before { content: '✗'; opacity: 1; color: #c62828; font-size: clamp(20px, 3.5vw, 28px); }
+        @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-10px); } 75% { transform: translateX(10px); } }
+        .option.disabled { cursor: not-allowed; opacity: 0.85; }
+        .submit-btn { display: block; width: 100%; padding: clamp(14px, 2.5vw, 20px); background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%); color: #ffffff; border: clamp(2px, 0.4vw, 4px) solid #a5d6a7; border-radius: clamp(10px, 1.5vw, 15px); font-size: clamp(17px, 2.5vw, 22px); font-weight: 700; cursor: pointer; transition: all 0.4s ease; box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4); text-shadow: 1px 1px 2px rgba(0,0,0,0.3); }
+        .submit-btn:hover:not(:disabled) { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(46, 125, 50, 0.5); border-color: #ffffff; }
+        .submit-btn:disabled { background: linear-gradient(135deg, #a0a0a0 0%, #808080 100%); cursor: not-allowed; transform: none; color: #e0e0e0; }
+        .result { margin-top: clamp(20px, 3vw, 30px); padding: clamp(20px, 3vw, 30px); background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%); color: #ffffff; border-radius: clamp(12px, 2vw, 20px); text-align: center; font-size: clamp(17px, 2.5vw, 22px); font-weight: 700; display: none; animation: slideIn 0.6s ease-out; box-shadow: 0 8px 25px rgba(46, 125, 50, 0.5); border: clamp(2px, 0.4vw, 4px) solid #a5d6a7; }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(30px) scale(0.9); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        .result.show { display: block; }
+        .result-icon { font-size: clamp(40px, 8vw, 60px); margin-bottom: clamp(10px, 2vw, 15px); animation: bounce 1s ease infinite; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        .explanation { margin-top: clamp(15px, 2.5vw, 20px); padding: clamp(16px, 3vw, 25px); background: rgba(255, 255, 255, 0.15); border-radius: clamp(10px, 1.5vw, 15px); font-size: clamp(14px, 2vw, 17px); line-height: 1.8; text-align: left; backdrop-filter: blur(10px); border: 2px solid rgba(255, 255, 255, 0.3); }
+        .decoration-bottom { text-align: center; font-size: clamp(20px, 4vw, 30px); margin-top: clamp(15px, 3vw, 25px); opacity: 0.6; }
+        @media (max-width: 768px) { body { padding: 10px; } .option:hover { transform: translateX(5px) scale(1.01); } }
+        @media (min-width: 1200px) { .container { max-width: 1000px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="decoration-top">🌾 🏛️ 💚</div>
+        <div class="question-badge">ข้อที่ 3</div>
+        <h1>🌴 ภูมิปัญญาท้องถิ่นสงขลา 🌴</h1>
+        <p class="subtitle">ภูมิปัญญา คือทรัพย์สินล้ำค่าของชาติ</p>
+
+        <div class="name-input-section">
+            <label for="groupSelect">👥 กรุณาเลือกกลุ่มของคุณ:</label>
+            <select id="groupSelect" required>
+                <option value="" selected>-- เลือกกลุ่ม (กลุ่ม 1 ถึง 6) --</option>
+                <option value="1">กลุ่ม 1</option>
+                <option value="2">กลุ่ม 2</option>
+                <option value="3">กลุ่ม 3</option>
+                <option value="4">กลุ่ม 4</option>
+                <option value="5">กลุ่ม 5</option>
+                <option value="6">กลุ่ม 6</option>
+            </select>
+        </div>
+
+        <div class="question">
+            ภูมิปัญญาท้องถิ่นของจังหวัดสงขลามีความสำคัญอย่างไร
+        </div>
+
+        <div class="options" id="options">
+            <label class="option">
+                <input type="radio" name="answer" value="0">
+                <span>ก. ใช้เฉพาะในอดีต ไม่เกี่ยวกับปัจจุบัน</span>
+            </label>
+            <label class="option">
+                <input type="radio" name="answer" value="1">
+                <span>ข. ช่วยสร้างอาชีพ รายได้ และรักษาอัตลักษณ์ของท้องถิ่น</span>
+            </label>
+            <label class="option">
+                <input type="radio" name="answer" value="2">
+                <span>ค. ใช้ได้เฉพาะบางอำเภอเท่านั้น</span>
+            </label>
+            <label class="option">
+                <input type="radio" name="answer" value="3">
+                <span>ง. ไม่มีผลต่อวิถีชีวิตของคนในชุมชน</span>
+            </label>
+        </div>
+
+        <button class="submit-btn" id="submitBtn">ส่งคำตอบ</button>
+
+        <div class="result" id="result">
+            <div class="result-icon" id="resultIcon"></div>
+            <div id="resultText"></div>
+            <div class="explanation">
+                <strong>💡 คำอธิบาย:</strong><br>
+                ภูมิปัญญาท้องถิ่นของจังหวัดสงขลามีความสำคัญอย่างมาก เพราะช่วยสร้างอาชีพและรายได้ให้กับคนในท้องถิ่น เช่น การทำหัตถกรรม การประมง การทำอาหารพื้นบ้าน นอกจากนี้ยังช่วยรักษาอัตลักษณ์และวัฒนธรรมของท้องถิ่นไว้ไม่ให้สูญหาย
+            </div>
+        </div>
+
+        <div class="decoration-bottom">🌱 🌳 🌿</div>
+    </div>
+
+    <script>
+        const correctAnswer = 1;
+        let userAnswer = null;
+
+        const submitBtn = document.getElementById('submitBtn');
+        const resultDiv = document.getElementById('result');
+        const resultIcon = document.getElementById('resultIcon');
+        const resultText = document.getElementById('resultText');
+        const options = document.querySelectorAll('.option');
+        const groupSelect = document.getElementById('groupSelect');
+
+        function saveScore(score) {
+            const group = groupSelect.value || '';
+            if (!group) return;
+            try {
+                const key = 'quizGroupScores';
+                const groups = JSON.parse(localStorage.getItem(key) || '[]');
+                const existing = groups.find(g => g.group === group);
+                if (existing) {
+                    existing.question3 = score;
+                    existing.total = (existing.question1 || 0) + (existing.question2 || 0) + (existing.question3 || 0);
+                    existing.lastUpdate = new Date().toISOString();
+                } else {
+                    groups.push({
+                        group: group,
+                        question1: 0,
+                        question2: 0,
+                        question3: score,
+                        total: score,
+                        lastUpdate: new Date().toISOString()
+                    });
+                }
+                localStorage.setItem(key, JSON.stringify(groups));
+                console.log('Group scores saved:', groups);
+            } catch (err) {
+                console.error('Error saving group score:', err);
+            }
+        }
+
+        document.querySelectorAll('input[name="answer"]').forEach((radio) => {
+            radio.addEventListener('change', (e) => {
+                userAnswer = parseInt(e.target.value);
+            });
+        });
+
+        submitBtn.addEventListener('click', () => {
+            if (!groupSelect.value) {
+                alert('🙏 กรุณาเลือกกลุ่มของคุณก่อน');
+                groupSelect.focus();
+                return;
+            }
+
+            if (userAnswer === null) {
+                alert('🙏 กรุณาเลือกคำตอบก่อนส่ง');
+                return;
+            }
+
+            options.forEach((option, index) => {
+                const radio = option.querySelector('input');
+                radio.disabled = true;
+                option.classList.add('disabled');
+
+                if (index === correctAnswer) {
+                    option.classList.add('correct');
+                } else if (userAnswer === index) {
+                    option.classList.add('incorrect');
+                }
+            });
+
+            submitBtn.disabled = true;
+
+            const isCorrect = userAnswer === correctAnswer;
+            const score = isCorrect ? 1 : 0;
+
+            if (isCorrect) {
+                resultIcon.textContent = '🎉';
+                resultText.innerHTML = '<strong>ถูกต้อง!</strong><br>ยอดเยี่ยม! กลุ่มของคุณได้ 1 คะแนนสำหรับข้อที่ 3';
+            } else {
+                resultIcon.textContent = '🙏';
+                resultText.innerHTML = '<strong>ไม่เป็นไร!</strong><br>คำตอบที่ถูกต้องคือ ข.<br>กลุ่มของคุณได้ 0 คะแนนสำหรับข้อที่ 3';
+            }
+
+            resultDiv.classList.add('show');
+            saveScore(score);
+        });
+    </script>
+</body>
+</html>
